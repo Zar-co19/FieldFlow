@@ -1,0 +1,200 @@
+[
+    {
+        "sensor_type": "HCSR501DRIVER",
+        "display_name": "PIR",
+        "interface": "DIGITAL",
+        "port_options": [
+            "NIO1",
+            "NIO2",
+            "NIO3",
+            "NIO4",
+            "NIO5",
+            "NIO6",
+            "NIO7",
+            "NIO8"
+        ],
+        "parameters": [],
+        "outputs": [
+            {
+                "name": "state",
+                "data_type": "boolean",
+                "unit": ":",
+                "description": ""
+            }
+        ],
+        "description": ""
+    },
+    {
+        "sensor_type": "YFS201",
+        "display_name": "YF-S201 Water Flow",
+        "interface": "DIGITAL",
+        "port_options": [
+            "NIO1",
+            "NIO2",
+            "NIO3",
+            "NIO4",
+            "NIO5",
+            "NIO6",
+            "NIO7",
+            "NIO8"
+        ],
+        "parameters": [],
+        "outputs": [
+            {
+                "name": "flow_rate",
+                "data_type": "float",
+                "unit": "L/min",
+                "description": ""
+            },
+            {
+                "name": "total_volume",
+                "data_type": "float",
+                "unit": "L",
+                "description": ""
+            },
+            {
+                "name": "pulse_count",
+                "data_type": "integer",
+                "unit": "",
+                "description": ""
+            }
+        ],
+        "description": ""
+    },
+    {
+        "sensor_type": "FIELDFLOWDRIVERDHT11",
+        "display_name": "DHT22",
+        "interface": "DIGITAL",
+        "port_options": [
+            "NIO1",
+            "NIO2",
+            "NIO3",
+            "NIO4",
+            "NIO5",
+            "NIO6",
+            "NIO7",
+            "NIO8"
+        ],
+        "parameters": [],
+        "outputs": [
+            {
+                "name": "TEMPERARTUR",
+                "data_type": "float",
+                "unit": "C",
+                "description": ""
+            }
+        ],
+        "description": ""
+    },
+    {
+        "sensor_type": "FIELDFLOWDRIVERDHT22",
+        "display_name": "DHT22",
+        "interface": "DIGITAL",
+        "port_options": [
+            "NIO1",
+            "NIO2",
+            "NIO3",
+            "NIO4",
+            "NIO5",
+            "NIO6",
+            "NIO7",
+            "NIO8"
+        ],
+        "parameters": [],
+        "outputs": [
+            {
+                "name": "Temperatur",
+                "data_type": "float",
+                "unit": "c",
+                "description": ""
+            }
+        ],
+        "description": ""
+    },
+    {
+        "sensor_type": "DHT22",
+        "display_name": "DHT22",
+        "interface": "DIGITAL",
+        "port_options": [
+            "NIO1",
+            "NIO2",
+            "NIO3",
+            "NIO4",
+            "NIO5",
+            "NIO6",
+            "NIO7",
+            "NIO8"
+        ],
+        "parameters": [],
+        "outputs": [
+            {
+                "name": "temperature",
+                "data_type": "float",
+                "unit": "°C",
+                "description": ""
+            },
+            {
+                "name": "humidity",
+                "data_type": "float",
+                "unit": "%",
+                "description": ""
+            }
+        ],
+        "description": ""
+    },
+    {
+        "sensor_type": "PZEM004T_V4",
+        "display_name": "PZEM-004T v4 Power Meter",
+        "interface": "DIGITAL",
+        "port_options": [
+            "NIO1",
+            "NIO2",
+            "NIO3",
+            "NIO4",
+            "NIO5",
+            "NIO6",
+            "NIO7",
+            "NIO8"
+        ],
+        "parameters": [],
+        "outputs": [
+            {
+                "name": "voltage",
+                "data_type": "float",
+                "unit": "V",
+                "description": ""
+            },
+            {
+                "name": "current",
+                "data_type": "float",
+                "unit": "A",
+                "description": ""
+            },
+            {
+                "name": "power",
+                "data_type": "float",
+                "unit": "W",
+                "description": ""
+            },
+            {
+                "name": "energy",
+                "data_type": "float",
+                "unit": "kWh",
+                "description": ""
+            },
+            {
+                "name": "frequency",
+                "data_type": "float",
+                "unit": "Hz",
+                "description": ""
+            },
+            {
+                "name": "power_factor",
+                "data_type": "float",
+                "unit": "ratio",
+                "description": ""
+            }
+        ],
+        "description": ""
+    }
+]

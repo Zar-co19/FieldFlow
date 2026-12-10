@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "name": "FieldFlow_Project",
+  "pous": [
+    {
+      "name": "MAIN",
+      "pou_type": "PROGRAM",
+      "language": "ST",
+      "source": "\nPROGRAM MAIN\n\nVAR\n    Sequence_1 : FB_Sequential;\nEND_VAR\n\n// Membaca tombol fisik NIO7\nSequence_1(Start := NIO7);\n\n// Menghubungkan output FB ke alamat absolut PCF8574\n%Q.0x21.0 := Sequence_1.Relay1;\n%Q.0x21.1 := Sequence_1.Relay2;\n%Q.0x21.2 := Sequence_1.Relay3;\n\nEND_PROGRAM\n"
+    },
+    {
+      "name": "FB_Sequential",
+      "pou_type": "FUNCTION_BLOCK",
+      "language": "ST",
+      "source": "\nFUNCTION_BLOCK FB_Sequential\n\nVAR_INPUT\n    Start : BOOL;\nEND_VAR\n\nVAR_OUTPUT\n    Relay1 : BOOL;\n    Relay2 : BOOL;\n    Relay3 : BOOL;\nEND_VAR\n\nVAR\n    Timer_1 : TON;\n    Timer_2 : TON;\nEND_VAR\n\n// Relay 1 aktif langsung ketika tombol ditekan\nRelay1 := Start;\n\n// Timer pertama menghitung 3 detik\nTimer_1(IN := Start, PT := T#3S);\n\n// Relay 2 aktif setelah 3 detik\nRelay2 := Timer_1.Q;\n\n// Timer kedua menghitung 3 detik setelah Timer 1 selesai\nTimer_2(IN := Timer_1.Q, PT := T#3S);\n\n// Relay 3 aktif setelah total 6 detik\nRelay3 := Timer_2.Q;\n\nEND_FUNCTION_BLOCK\n"
+    },
+    {
+      "name": "LD_Main",
+      "pou_type": "PROGRAM",
+      "language": "LD",
+      "source": ""
+    }
+  ],
+  "gvls": {
+    "Global_Variables": "VAR_GLOBAL\nEND_VAR",
+    "IO_Mapping": "VAR_GLOBAL\nEND_VAR"
+  },
+  "duts": {},
+  "tasks": [
+    {
+      "name": "MainTask",
+      "interval_ms": 50,
+      "programs": [
+        "MAIN"
+      ]
+    }
+  ]
+}

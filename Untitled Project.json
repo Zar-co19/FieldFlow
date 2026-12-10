@@ -1,0 +1,33 @@
+{
+    "application": "FieldFlow",
+    "project_version": "1.0",
+    "project_name": "Untitled Project",
+    "canvas": {
+        "width": 1920,
+        "height": 1080
+    },
+    "widgets": [
+        {
+            "id": "60e19ceb",
+            "type": "numeric",
+            "name": "Gas Indikator",
+            "position": {
+                "x": 880.0,
+                "y": 500.0
+            },
+            "size": {
+                "width": 150.0,
+                "height": 90.0
+            },
+            "properties": {
+                "variable": "gas_1.raw",
+                "unit": "PPM",
+                "min": 0.0,
+                "max": 100.0,
+                "fill_color": "#00AEEF",
+                "show_value": true,
+                "show_unit": true
+            }
+        }
+    ]
+}
